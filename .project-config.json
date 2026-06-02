@@ -1,0 +1,35 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "s3://vida-prod-gitrepo/webdev-git/310519663660968930/V72ukATchmYXRGmFEULyEJ",
+    "access_key_id": "ASIAZV3A2ECZASKESNKG",
+    "secret_access_key": "4FZnRX5ucHdRmP1cEtQP0ovsJ1fS6w1+2HKzYyNq",
+    "session_token": "IQoJb3JpZ2luX2VjEFIaCXVzLWVhc3QtMSJHMEUCIGLsc0RPCXm2szPHKxI6WWavrBG7EdjepRspehjud0CSAiEAz8aRhLvhR1KPflyAAU5rrveC5RmXN88Nwjf42x9Je3Iq9gMIGxAEGgw2NjUzODYwOTg4NjYiDKCCRgHVzbvbXTWpySrTAyRppGu94ZRqwXJkyg4tNl6oMHy64/SeVxGATXb6+8h94FJPHqiTmM/KGasohgvdTjPRg832eRO2619t680/33p8fCR0ph0jKsgoREIYdXSM6epDxqZrYbz8ZHB6MVN1+HQz7uhQk1KYfFCLnSysd1yeXrGIs70rFbwWVou3OTTDwGretcHjUyiXFKyyA7RaviXo6Gi2Ux9BRGYUl6FT1eZFh18qoEtHZOSs51j9b2yfppLAcyPjJdlhL6SfIGBqU5ZKg872NeIpTfzt4gZvOxoaemLSUKMrP8vHoOANlgBse8FKjvxz61UKW+X6kyk1E+O8NBujWRs7zsMU9HiCcNcQQw7G5Tkhk4ucTrRg5hnCthJqHLNmgJSZs32LvNXMYVVphavzWAVhmLF1hc65erRfaEprzgAVGMRQAd0fWVLGKE0jAS4eKoOq2ZjB95EiNNCEXM38fkXYXWMpON+MLTgMtLJv8whuf1DhmTR/9bnftGrm7XDbSgrNk3wj1lh9ttLRvX+y9xGdjuWk0uLHymIfpyntGEVmPO8mPX72tfcJOemTVkwdkLUxxvwKemn+zBYeek5irBLlWytUS5/CLLyVnu/at1oUxVgkRImOrFa5oe2jMJnn+NAGOp0B96zbN3NNVGHJRlzGdtFyiXaAws/G/vJVb2pzTK8XF+4CXRLR3+NTuZ9xI5G5ryl3ZSzbVj+kPfXbfeBiLv0NoIYb3Qlv4KiMGX7ddZr0GaSAebBnbkhjP99YfSMKQRd8EqUlEGC0nU+ChPCnw3l9RCWkBLz8NvpnJZTowLwixdxuDN+63lVXnusD66DDTud7CPI73BqMPiqXXaFccA==",
+    "expiration": "2026-06-02T13:36:25.000Z"
+  },
+  "name": "ublox-asset-tracker",
+  "path": "/home/ubuntu/ublox-asset-tracker",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "E8c4qhTg7ok4Dqr2toi9Kf",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "ZcRs7GACBfdFhYfD6Tc7tT",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "ahmad ahadi",
+    "OWNER_OPEN_ID": "Kx7NprEzR4Yx3cEcSJn74D",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "41e7397d-1b77-4096-a765-60c7b2cf91e5",
+    "VITE_APP_ID": "V72ukATchmYXRGmFEULyEJ",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "u-blox IoT Asset Tracker Dashboard",
+    "VITE_FRONTEND_FORGE_API_KEY": "WfLpEkfpKBDSixijBQA6W9",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
